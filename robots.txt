@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Nothing here needs hiding, but the mail handler has no business being crawled.
+Disallow: /send.php
+
+Sitemap: https://mbltt.rs/sitemap.xml
